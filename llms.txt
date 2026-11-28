@@ -1,0 +1,25 @@
+# FastPeopleSearch Scraper - Name, Reverse Phone & Address
+
+> Searches FastPeopleSearch three ways and returns the same public people-search record: skip trace by name, reverse phone lookup (caller ID) by number, or reverse address search by location. Each record has current and previous addresses, phone numbers, emails, aliases, relatives and associates. No login, no API key. Runs on built-in US residential proxies and clears Cloudflare with a real browser, so it returns real records, not block pages.
+
+## What it does
+- Input: a "Search by" mode (name, phone or address) plus one or more queries, one per line: name as "Full Name, City, ST", phone as "206-555-0142" (any format), or address as "123 Main St, Houston, TX". Plus how many matches to pull per query.
+- Output: one JSON record per matched person with fullName, age, currentAddress, previousAddresses, phones, emails, akaNames, relatives, associates, and the source profileUrl.
+- Billing: pay per event, a small charge per search plus the main charge per full record returned.
+
+## Prices
+- `Name Searched`: $0.03 (Scale plan $0.027, Business plan and above $0.024) - once per search the site answered, whether or not it matched anyone. A search Cloudflare blocked is not charged.
+- `Person Record Returned`: $0.10 (Scale plan $0.09, Business plan and above $0.08) - once per person record saved.
+- Example: one name with 5 records costs $0.53; a reverse phone lookup that finds its owner costs $0.13. No query given runs a free example. Apify's free plan includes $5 of monthly credit.
+
+## Who uses it
+Debt collectors, repossession agents, process servers, private investigators, real-estate wholesalers, and OSINT researchers. "Skip tracing" is the industry term for locating a person from partial identifiers.
+
+## How it works (why it is different)
+FastPeopleSearch has no public API, geo-blocks non-US traffic, and is behind Cloudflare, so there is no endpoint to call. This Actor uses a US residential IP and a patched real browser that clears Cloudflare's managed challenge the way a human visitor does, then parses the public record from the page. Competing "scrapers" that only make HTTP calls return a Cloudflare block page; this one is proven to return real data.
+
+## Important
+Not FCRA-compliant. Do not use for employment, tenant, credit or insurance decisions. US coverage only. For locating people and research within applicable law.
+
+## Reverse lookups
+Built in. Set "Search by" to Phone for reverse phone lookup (caller ID), or Address to see who lives at a location. All three modes return the same full record.
