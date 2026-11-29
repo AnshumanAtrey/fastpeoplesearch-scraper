@@ -1,13 +1,51 @@
 # FastPeopleSearch Scraper - Name, Reverse Phone & Address
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/fastpeoplesearch-scraper) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastPeopleSearch%20Scraper%20-%20Name%2C%20Reverse%20Phone%20%26%20Address&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/fastpeoplesearch-scraper?fpr=free-access) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastPeopleSearch%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [FastPeopleSearch Scraper - Name, Reverse Phone & Address](https://apify.com/anshumanatrey/fastpeoplesearch-scraper) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
-In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/fastpeoplesearch-scraper` (asks for your Apify API token).
+This repo is the public home of the [FastPeopleSearch Scraper - Name, Reverse Phone & Address](https://apify.com/anshumanatrey/fastpeoplesearch-scraper?fpr=free-access) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/fastpeoplesearch-scraper` (asks for your Apify API token). Links to apify.com on this page carry a referral code that credits the author.
 
 Search FastPeopleSearch three ways and get the same full public people-search record back: skip trace a person **by name**, run a **reverse phone lookup** (caller ID) on a number, or a **reverse address** search to see who lives (and lived) somewhere. Each match returns current and previous addresses, phone numbers, email addresses, aliases, relatives and associates, pulled straight from FastPeopleSearch. No login, no API key, no browser extension.
 
 It is built for the people who skip trace for a living: debt collectors, repossession agents, process servers, private investigators, real-estate wholesalers, and OSINT researchers.
+
+**⚡ Start in 60 seconds**
+
+**[1] → Get a free Apify account:** [Create account](https://apify.com/anshumanatrey/fastpeoplesearch-scraper?fpr=free-access) (referral link: it credits this actor's author and costs you nothing). $5 of free usage every month, no card.
+
+**[2] → Connect it to your AI**, signed in with that same Apify account.
+
+One click:
+
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastPeopleSearch%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper) [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=fastpeoplesearch-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9mYXN0cGVvcGxlc2VhcmNoLXNjcmFwZXIifQ%3D%3D) [![Add to LM Studio](https://img.shields.io/badge/Add_to-LM_Studio-4338CA?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/install-mcp?name=fastpeoplesearch-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9mYXN0cGVvcGxlc2VhcmNoLXNjcmFwZXIifQ%3D%3D) [![Add to Kiro](https://img.shields.io/badge/Add_to-Kiro-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIuNWE3LjUgNy41IDAgMCAwLTcuNSA3LjV2MTAuNmwyLjUtMS42IDIuNSAxLjYgMi41LTEuNiAyLjUgMS42IDIuNS0xLjYgMi41IDEuNlYxMEE3LjUgNy41IDAgMCAwIDEyIDIuNXpNOS4zIDExLjVhMS4zIDEuMyAwIDEgMSAwLTIuNiAxLjMgMS4zIDAgMCAxIDAgMi42em01LjQgMGExLjMgMS4zIDAgMSAxIDAtMi42IDEuMyAxLjMgMCAwIDEgMCAyLjZ6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://kiro.dev/launch/mcp/add?name=fastpeoplesearch-scraper&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper%22%7D)
+
+One command:
+
+- ![Claude Code](https://img.shields.io/badge/Claude_Code-1_command-1F1A17?style=for-the-badge&logo=claude&logoColor=D97757) `/plugin install fastpeoplesearch-scraper --marketplace AnshumanAtrey/fastpeoplesearch-scraper` (the tool plus a skill with the plan below), or `claude mcp add --transport http fastpeoplesearch-scraper "https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper"`; then run `/mcp` to sign in
+- ![Codex](https://img.shields.io/badge/Codex-1_command-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNmw2IDYtNiA2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTEyLjUgMThoNy41IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white) `codex mcp add fastpeoplesearch-scraper --url "https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper"`, then `codex mcp login fastpeoplesearch-scraper`
+- ![VS Code](https://img.shields.io/badge/VS_Code-1_command-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTE3LjUgMi41IDkgMTAuMyA0LjcgNyAzIDcuOXY4LjJsMS43LjlMOSAxMy43bDguNSA3LjggMy41LTEuN1Y0LjJ6TTUgMTQuOVY5LjFsMyAyLjl6bTEyLjMgMS44TDEyIDEybDUuMy00Ljd6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white) `code --add-mcp '{"name":"fastpeoplesearch-scraper","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper"}'`, then start it from MCP: List Servers and sign in
+- ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-1_command-1A56DB?style=for-the-badge&logo=googlegemini&logoColor=white) `gemini extensions install https://github.com/AnshumanAtrey/fastpeoplesearch-scraper`
+
+By hand:
+
+- **Claude**, if the button opens Connectors without a form: Add → Add custom connector → paste the URL below → Add → sign in to Apify
+- ![ChatGPT](https://img.shields.io/badge/Add_to-ChatGPT-0F0F0F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNS41QTIuNSAyLjUgMCAwIDEgNi41IDNoMTFBMi41IDIuNSAwIDAgMSAyMCA1LjV2OGEyLjUgMi41IDAgMCAxLTIuNSAyLjVIMTBsLTUgNHYtNC4yQTIuNSAyLjUgMCAwIDEgNCAxMy41eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D&logoColor=white) Plugins → Add → Add custom MCP server → paste the URL below, OAuth → tick "I understand" → Create as a plugin → sign in to Apify (a work account may need its admin to allow custom servers)
+- ![Perplexity](https://img.shields.io/badge/Add_to-Perplexity-1A7F8E?style=for-the-badge&logo=perplexity&logoColor=white) Computer → Plugins → Add custom → Import plugin from GitHub → paste `https://github.com/AnshumanAtrey/fastpeoplesearch-scraper` → sign in to Apify
+- **Any other AI app:** add a remote MCP server with `https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper`
+- **Apify AI or Apify's MCP server:** ask for `anshumanatrey/fastpeoplesearch-scraper` by its ID
+
+**[3] → Paste this prompt**:
+
+```text
+Find US people records with FastPeopleSearch Scraper (anshumanatrey/fastpeoplesearch-scraper).
+1. Ask me what I have: names with city and state, phone numbers, or street addresses. Confirm the searches and the mode (name, phone or address).
+2. Run ONE search with all of them together. No test runs, no repeats.
+3. Fetch every record the run returns and show them all: I pay for each one. For each: name, age, current and past addresses, phone numbers, emails, relatives and associates.
+```
+
+Pay per event: **$0.03 per search** (each name, phone number or address you look up) and **$0.10 per person record returned**.
+
+🛠 Something off? [Open an issue](https://apify.com/anshumanatrey/fastpeoplesearch-scraper/issues/open?fpr=free-access) → we reply within hours.
 
 ## What you get per person
 

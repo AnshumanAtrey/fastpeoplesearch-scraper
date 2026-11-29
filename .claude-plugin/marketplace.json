@@ -1,0 +1,14 @@
+{
+  "name": "fastpeoplesearch-scraper",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "fastpeoplesearch-scraper",
+      "source": "./",
+      "description": "Skip trace by name, reverse phone or address on FastPeopleSearch: addresses, phones, emails and relatives. No login or API key. Built for collections."
+    }
+  ]
+}

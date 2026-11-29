@@ -7,6 +7,29 @@
 - Output: one JSON record per matched person with fullName, age, currentAddress, previousAddresses, phones, emails, akaNames, relatives, associates, and the source profileUrl.
 - Billing: pay per event, a small charge per search plus the main charge per full record returned.
 
+## Use it from an AI assistant
+
+1. A free Apify account ($5 of free usage every month, no card): https://apify.com/anshumanatrey/fastpeoplesearch-scraper?fpr=free-access (referral link)
+2. Connect it, signed in with that same account:
+- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastPeopleSearch%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper (or Customize > Connectors > Add > Add custom connector > paste the MCP URL).
+- Cursor: https://cursor.com/en/install-mcp?name=fastpeoplesearch-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9mYXN0cGVvcGxlc2VhcmNoLXNjcmFwZXIifQ%3D%3D
+- LM Studio: https://lmstudio.ai/install-mcp?name=fastpeoplesearch-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9mYXN0cGVvcGxlc2VhcmNoLXNjcmFwZXIifQ%3D%3D
+- Kiro: https://kiro.dev/launch/mcp/add?name=fastpeoplesearch-scraper&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ffastpeoplesearch-scraper%22%7D
+- Claude Code: /plugin install fastpeoplesearch-scraper --marketplace AnshumanAtrey/fastpeoplesearch-scraper (the tool plus a skill with the plan), or claude mcp add --transport http fastpeoplesearch-scraper "https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper"; then /mcp to sign in.
+- Codex: codex mcp add fastpeoplesearch-scraper --url "https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper", then codex mcp login fastpeoplesearch-scraper.
+- VS Code: code --add-mcp '{"name":"fastpeoplesearch-scraper","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper"}'
+- Gemini CLI: gemini extensions install https://github.com/AnshumanAtrey/fastpeoplesearch-scraper
+- ChatGPT: Plugins > Add > Add custom MCP server > paste the MCP URL, OAuth > tick "I understand" > Create as a plugin > sign in to Apify (a work account may need its admin to allow custom servers).
+- Perplexity: Computer > Plugins > Add custom > Import plugin from GitHub > paste https://github.com/AnshumanAtrey/fastpeoplesearch-scraper > sign in to Apify.
+- Any other MCP client: https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper, signed in with Apify or Authorization: Bearer <APIFY_TOKEN>.
+- Apify AI or Apify's MCP server: ask for anshumanatrey/fastpeoplesearch-scraper by its ID.
+3. A prompt that works:
+
+   Find US people records with FastPeopleSearch Scraper (anshumanatrey/fastpeoplesearch-scraper).
+   1. Ask me what I have: names with city and state, phone numbers, or street addresses. Confirm the searches and the mode (name, phone or address).
+   2. Run ONE search with all of them together. No test runs, no repeats.
+   3. Fetch every record the run returns and show them all: I pay for each one. For each: name, age, current and past addresses, phone numbers, emails, relatives and associates.
+
 ## Prices
 - `Name Searched`: $0.03 (Scale plan $0.027, Business plan and above $0.024) - once per search the site answered, whether or not it matched anyone. A search Cloudflare blocked is not charged.
 - `Person Record Returned`: $0.10 (Scale plan $0.09, Business plan and above $0.08) - once per person record saved.
