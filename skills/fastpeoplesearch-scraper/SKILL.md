@@ -1,6 +1,6 @@
 ---
 name: fastpeoplesearch-scraper
-description: Use when the user wants to find US people records. Runs the FastPeopleSearch Scraper - Name, Reverse Phone & Address Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row.
+description: "Use when the user wants to find US people records. Runs the FastPeopleSearch Scraper - Name, Reverse Phone & Address Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row."
 ---
 
 # FastPeopleSearch Scraper - Name, Reverse Phone & Address
