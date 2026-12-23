@@ -72,7 +72,7 @@ One row per matching person, as structured JSON, CSV, Excel or via the API.
 
 ## Why there is no "just use their API" version
 
-FastPeopleSearch has no public API, geo-blocks non-US traffic, and sits behind Cloudflare. There is no endpoint to call. This Actor reaches the data the only way that actually works: a real browser on a US residential connection that clears Cloudflare the way a human visitor does, then reads the public record off the page. That is the difference between this and the dead "scrapers" that just return a Cloudflare block page: this one is proven to return real records.
+FastPeopleSearch has no public API, geo-blocks non-US traffic, and sits behind Cloudflare. There is no endpoint to call. This Actor opens the site's own pages over US residential connections with the exact fingerprint of a current browser, moves to a fresh connection whenever one is turned away, and reads the public record off the page. That is the difference between this and the dead "scrapers" that just return a Cloudflare block page: this one is proven to return real records.
 
 - Runs on built-in US residential proxies (no proxy setup from you).
 - No account, no API key, no CAPTCHA solving on your side.
@@ -92,14 +92,15 @@ Pay per event: **$0.03 per search** (each name, phone number or address you look
 | Event | Free and Starter plans | Scale plan | Business plan and above | When it fires |
 |---|---|---|---|---|
 | Name Searched | $0.03 | $0.027 | $0.024 | Once per search the site answered, whether or not it matched anyone |
-| Person Record Returned | $0.10 | $0.09 | $0.08 | Once per person record saved |
+| Person Record Returned | $0.10 | $0.09 | $0.08 | Once per person record saved. Free when the person's own page could not be opened |
 
 | Run | Charged | Price |
 |---|---|---|
 | One name, 5 records (the default) | 1 search + 5 records | $0.53 |
 | One reverse phone lookup that finds its owner | 1 search + 1 record | $0.13 |
 | A search that matches nobody | 1 search | $0.03 |
-| A search Cloudflare blocked on every retry | nothing | $0.00 |
+| A search the site refused on every connection | nothing | $0.00 |
+| A person whose own page could not be opened | nothing for that row | $0.00 |
 | No query given: the free example, John Smith in Houston, TX | nothing | $0.00 |
 
 Apify's free plan includes $5 of monthly credit, which covers about 38 single-record lookups. Set **Records per search** lower to pay for fewer records on a common name.

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-23 - Working again, and faster
+
+FastPeopleSearch started refusing every connection in early December, so searches came back as "Blocked by Cloudflare" rows (never charged). Fixed.
+
+- Pages are now read directly with a current browser's fingerprint over US residential connections, without starting a browser: a name with 5 records takes seconds instead of minutes.
+- A connection the site accepts is kept for the whole run; when one is turned away, fresh ones are tried at once.
+- When the site refuses every connection, the run now ends as failed with a clear message, instead of succeeding with nothing but "blocked" rows. Nothing is charged.
+- The current address is now read for everyone. About a third of records came without it, although the page showed it.
+- A person whose own page could not be opened is no longer charged as a full record.
+- Same inputs, same output fields, same prices.
+
 ## 2026-11-26 - Phone & address search
 
 Phone and address search added (build 1.0.11+). One actor now covers all of FastPeopleSearch's search modes. Kept under version 1.0 so the build stays on the `latest` tag.
