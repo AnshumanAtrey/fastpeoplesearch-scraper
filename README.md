@@ -103,7 +103,7 @@ Pay per event: **$0.03 per search** (each name, phone number or address you look
 | A person whose own page could not be opened | nothing for that row | $0.00 |
 | No query given: the free example, John Smith in Houston, TX | nothing | $0.00 |
 
-Apify's free plan includes $5 of monthly credit, which covers about 38 single-record lookups. Set **Records per search** lower to pay for fewer records on a common name.
+Apify's free plan includes $5 of monthly credit, which covers about 38 single-record lookups. Set **Records per search** lower to pay for fewer records on a common name. A maximum cost set on the run is kept: the run stops before a search or a person it does not cover, and says so.
 
 ## FAQ
 

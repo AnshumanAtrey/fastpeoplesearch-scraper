@@ -9,6 +9,7 @@ FastPeopleSearch started refusing every connection in early December, so searche
 - When the site refuses every connection, the run now ends as failed with a clear message, instead of succeeding with nothing but "blocked" rows. Nothing is charged.
 - The current address is now read for everyone. About a third of records came without it, although the page showed it.
 - A person whose own page could not be opened is no longer charged as a full record.
+- A run with a maximum cost now stops cleanly when it is reached and says so.
 - Same inputs, same output fields, same prices.
 
 ## 2026-11-26 - Phone & address search
