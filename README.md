@@ -43,7 +43,7 @@ Find US people records with FastPeopleSearch Scraper (anshumanatrey/fastpeoplese
 3. Fetch every record the run returns and show them all: I pay for each one. For each: name, age, current and past addresses, phone numbers, emails, relatives and associates.
 ```
 
-Pay per event: **$0.03 per search** (each name, phone number or address you look up) and **$0.10 per person record returned**.
+Pay per event: **$0.005 per search** (each name, phone number or address you look up) and **$0.01 per person record returned**.
 
 🛠 Something off? [Open an issue](https://apify.com/anshumanatrey/fastpeoplesearch-scraper/issues/open?fpr=free-access) → we reply within hours.
 
@@ -72,7 +72,7 @@ One row per matching person, as structured JSON, CSV, Excel or via the API.
 
 ## Why there is no "just use their API" version
 
-FastPeopleSearch has no public API, geo-blocks non-US traffic, and sits behind Cloudflare. There is no endpoint to call. This Actor opens the site's own pages over US residential connections with the exact fingerprint of a current browser, moves to a fresh connection whenever one is turned away, and reads the public record off the page. That is the difference between this and the dead "scrapers" that just return a Cloudflare block page: this one is proven to return real records.
+FastPeopleSearch has no public API, geo-blocks non-US traffic, and sits behind Cloudflare. There is no endpoint to call. This Actor opens the site's own pages over US residential connections with the exact fingerprint of a current browser, asks over several connections at once, replaces each one that is turned away, and reads the public record off the page. That is the difference between this and the dead "scrapers" that just return a Cloudflare block page: this one is proven to return real records.
 
 - Runs on built-in US residential proxies (no proxy setup from you).
 - No account, no API key, no CAPTCHA solving on your side.
@@ -87,23 +87,23 @@ FastPeopleSearch has no public API, geo-blocks non-US traffic, and sits behind C
 
 ## How much does it cost to search FastPeopleSearch?
 
-Pay per event: **$0.03 per search** (each name, phone number or address you look up) and **$0.10 per person record returned**. No start fee, no monthly fee, platform usage and the US residential proxy included. On paid Apify plans the Store discount lowers both:
+Pay per event: **$0.005 per search** (each name, phone number or address you look up) and **$0.01 per person record returned**. No start fee, no monthly fee, platform usage and the US residential proxy included. On paid Apify plans the Store discount lowers both:
 
 | Event | Free and Starter plans | Scale plan | Business plan and above | When it fires |
 |---|---|---|---|---|
-| Name Searched | $0.03 | $0.027 | $0.024 | Once per search the site answered, whether or not it matched anyone |
-| Person Record Returned | $0.10 | $0.09 | $0.08 | Once per person record saved. Free when the person's own page could not be opened |
+| Name Searched | $0.005 | $0.0045 | $0.004 | Once per search the site answered, whether or not it matched anyone |
+| Person Record Returned | $0.01 | $0.009 | $0.008 | Once per person record saved. Free when the person's own page could not be opened |
 
 | Run | Charged | Price |
 |---|---|---|
-| One name, 5 records (the default) | 1 search + 5 records | $0.53 |
-| One reverse phone lookup that finds its owner | 1 search + 1 record | $0.13 |
-| A search that matches nobody | 1 search | $0.03 |
+| One name, 5 records (the default) | 1 search + 5 records | $0.055 |
+| One reverse phone lookup that finds its owner | 1 search + 1 record | $0.015 |
+| A search that matches nobody | 1 search | $0.005 |
 | A search the site refused on every connection | nothing | $0.00 |
 | A person whose own page could not be opened | nothing for that row | $0.00 |
 | No query given: the free example, John Smith in Houston, TX | nothing | $0.00 |
 
-Apify's free plan includes $5 of monthly credit, which covers about 38 single-record lookups. Set **Records per search** lower to pay for fewer records on a common name. A maximum cost set on the run is kept: the run stops before a search or a person it does not cover, and says so.
+Apify's free plan includes $5 of monthly credit, which covers about 330 single-record lookups. Set **Records per search** lower to pay for fewer records on a common name. A maximum cost set on the run is kept: the run stops before a search or a person it does not cover, and says so.
 
 ## FAQ
 

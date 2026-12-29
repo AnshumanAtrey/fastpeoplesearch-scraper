@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-29 - Lower prices, faster searches
+
+- New prices: $0.01 per person record (was $0.10) and $0.005 per search (was $0.03). A name with 5 records costs $0.055 instead of $0.53.
+- Every page is now asked for in several different ways at the same time, and a run uses more of what works at that moment. What Cloudflare lets through changes by the hour, so no search depends on one kind of connection any more.
+- Tested on December 29 with 25 random names and cities: every search came back complete, all 150 pages read, about a third faster than the version before.
+- When the site refuses every connection, the run now gives up after about a minute, with a row for every search it could not read. Still not charged.
+- One real search now runs on this Actor every day, so a change on the site's side is noticed the same day.
+- Same inputs, same output fields.
+
 ## 2026-12-29 - Working again after Cloudflare's late December change
 
 Between December 24 and 29 many searches failed with "turned away all 40 US connections" (never charged). Cloudflare had started to check almost every connection on its first request. Fixed.

@@ -19,5 +19,5 @@ Follow this plan. It is the README prompt, in the user's words:
 - The `fastpeoplesearch-scraper` MCP server (`https://mcp.apify.com?tools=anshumanatrey/fastpeoplesearch-scraper`) runs the Apify actor `anshumanatrey/fastpeoplesearch-scraper`. The first call asks the user to sign in to Apify; runs bill to their account.
 - A run returns a dataset ID and an item count. Fetch the rows with the dataset tool using a `limit` equal to the item count (page with `offset` past 100). The server suggests 20, but the user pays for every row, so show them all.
 - Make one run with every input together; do not start test runs or one run per item.
-- Price: Pay per event: **$0.03 per search** (each name, phone number or address you look up) and **$0.10 per person record returned**.
+- Price: Pay per event: **$0.005 per search** (each name, phone number or address you look up) and **$0.01 per person record returned**.
 - No Apify account yet: https://apify.com/anshumanatrey/fastpeoplesearch-scraper?fpr=free-access (Try for free: $5 of free usage every month, no card).

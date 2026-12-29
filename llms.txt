@@ -31,15 +31,15 @@
    3. Fetch every record the run returns and show them all: I pay for each one. For each: name, age, current and past addresses, phone numbers, emails, relatives and associates.
 
 ## Prices
-- `Name Searched`: $0.03 (Scale plan $0.027, Business plan and above $0.024) - once per search the site answered, whether or not it matched anyone. A search the site refused on every connection is not charged.
-- `Person Record Returned`: $0.10 (Scale plan $0.09, Business plan and above $0.08) - once per person record saved; free when the person's own page could not be opened.
-- Example: one name with 5 records costs $0.53; a reverse phone lookup that finds its owner costs $0.13. No query given runs a free example. Apify's free plan includes $5 of monthly credit.
+- `Name Searched`: $0.005 (Scale plan $0.0045, Business plan and above $0.004) - once per search the site answered, whether or not it matched anyone. A search the site refused on every connection is not charged.
+- `Person Record Returned`: $0.01 (Scale plan $0.009, Business plan and above $0.008) - once per person record saved; free when the person's own page could not be opened.
+- Example: one name with 5 records costs $0.055; a reverse phone lookup that finds its owner costs $0.015. No query given runs a free example. Apify's free plan includes $5 of monthly credit.
 
 ## Who uses it
 Debt collectors, repossession agents, process servers, private investigators, real-estate wholesalers, and OSINT researchers. "Skip tracing" is the industry term for locating a person from partial identifiers.
 
 ## How it works (why it is different)
-FastPeopleSearch has no public API, geo-blocks non-US traffic, and is behind Cloudflare, so there is no endpoint to call. This Actor opens the site's own pages over US residential connections with the exact fingerprint of a current browser, moves to a fresh connection whenever one is turned away, and parses the public record from the page. "Scrapers" that make plain HTTP calls get a Cloudflare block page; this one is proven to return real data.
+FastPeopleSearch has no public API, geo-blocks non-US traffic, and is behind Cloudflare, so there is no endpoint to call. This Actor opens the site's own pages over US residential connections with the exact fingerprint of a current browser, asks over several connections at once, replaces each one that is turned away, and parses the public record from the page. "Scrapers" that make plain HTTP calls get a Cloudflare block page; this one is proven to return real data.
 
 ## Important
 Not FCRA-compliant. Do not use for employment, tenant, credit or insurance decisions. US coverage only. For locating people and research within applicable law.
