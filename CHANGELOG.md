@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-29 - Working again after Cloudflare's late December change
+
+Between December 24 and 29 many searches failed with "turned away all 40 US connections" (never charged). Cloudflare had started to check almost every connection on its first request. Fixed.
+
+- A connection under check now asks again instead of being dropped, and every search asks from mainland US and Puerto Rico home addresses at the same time.
+- Tested on December 29 with random names and cities: 18 of 18 searches came back complete, all 198 pages read.
+- "Houston, Texas" and "Houston, TX 77002" now work like "Houston, TX". A state written in full used to lose the city: a name search then covered the whole state, and an address search found nobody.
+- Same inputs, same output fields, same prices.
+
 ## 2026-12-23 - Working again, and faster
 
 FastPeopleSearch started refusing every connection in early December, so searches came back as "Blocked by Cloudflare" rows (never charged). Fixed.
